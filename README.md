@@ -1,3 +1,9 @@
+<p align="left">
+    <a href="https://backoffice.tedneustaedter.com">
+        <img src="images/backoffice-logo.png" alt="CAE Logo" width="400">
+    </a>
+</p>
+
 # BackOffice
 
 ### By Sooke Software
